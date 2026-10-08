@@ -9,6 +9,6 @@ public class Looker : MonoBehaviour
     void Update()
     {
         // Point the object at the world origin (0,0,0)
-        looker.LookAt(new Vector3(transform.position.x, transform.position.y, player.position.z));
+        looker.LookAt(new Vector3(player.position.x, transform.position.y, player.position.z));
     }
 }
