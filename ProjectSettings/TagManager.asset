@@ -6,15 +6,16 @@ TagManager:
   tags:
   - CinemachineTarget
   - Weaponry
+  - Destroyable
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - ground
   - Water
   - UI
   - 
-  - 
+  - Weapon
   - 
   - 
   - 
