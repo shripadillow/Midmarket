@@ -1,0 +1,13 @@
+# Blender 5.2.0 LTS MTL File: 'Food_2k.blend'
+# www.blender.org
+
+newmtl Food
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Food_Basecolor_2k.png
+map_Ns Food_Roughness_2k.png
+map_refl Food_Metallic_2k.png

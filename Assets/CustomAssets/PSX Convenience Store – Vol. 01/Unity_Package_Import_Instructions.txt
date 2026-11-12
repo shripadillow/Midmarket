@@ -1,0 +1,23 @@
+Tested With
+- Unity 6.6 (6000.6.8f1)
+- URP (Universal Render Pipeline)
+
+Import Options
+You can import the package using any of the following methods:
+- Double-click the .unitypackage file
+- In Unity: Assets > Import Package > Custom Package…
+- Right-click in the Project window > Import Package > Custom Package…
+
+Import Steps
+1. Choose one of the import methods above.
+2. In the Import dialog, leave all items checked.
+3. Click Import.
+
+After Import
+- Assets will appear in:
+  Assets/PolyNomad/PsxConvenienceStore
+- Included folders:
+  FBX (meshes only)
+  Materials
+  Prefabs 
+  Textures (256×256 PNG)
