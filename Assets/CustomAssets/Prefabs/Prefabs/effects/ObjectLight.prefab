@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8412028133035994640}
   - component: {fileID: 7719736802553081214}
   m_Layer: 0
-  m_Name: SoupObjectLight
+  m_Name: ObjectLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
